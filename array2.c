@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
 float price[3];
-printf("Enter three prices =");
+printf("Enter three prices =\n");
 scanf("%f",&price[0]);
 scanf("%f",&price[1]);
 scanf("%f",&price[2]);
